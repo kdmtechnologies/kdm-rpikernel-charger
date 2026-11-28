@@ -1,0 +1,1 @@
+rdinit=/charger video=HDMI-A-1:d video=HDMI-A-2:d video=DSI-1:1080x1920 quiet loglevel=0 logo.nologo vt.global_cursor_default=0 consoleblank=0

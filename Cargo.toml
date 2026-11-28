@@ -1,0 +1,16 @@
+[package]
+name = "kdm-charger"
+version = "0.1.0"
+edition = "2021"
+description = "Minimal PID 1 off-mode charging UI and power-handshake daemon for KDM CM4 (SH8801A AMOLED + MAX17055 + ATtiny84A)"
+
+[dependencies]
+embedded-graphics = "0.8"
+libc = "0.2"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

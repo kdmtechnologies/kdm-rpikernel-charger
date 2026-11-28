@@ -1,0 +1,4 @@
+/target
+/dist
+*.cpio.gz
+.DS_Store
