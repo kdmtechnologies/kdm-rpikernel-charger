@@ -1,4 +1,4 @@
-# kdm-charger
+# kdm-rpikernel-charger
 
 Minimal **PID 1** off-mode charging app (Rust) + `initramfs` for Raspberry Pi CM4 with:
 - **SH8801A** 5.44" 1080×1920 MIPI DSI AMOLED (`/dev/fb0`)
